@@ -173,7 +173,8 @@
   if (copy) {
     var note = document.getElementById('req-note');
     copy.addEventListener('click', function () {
-      var text = document.getElementById('req-text').textContent.replace(/\s+/g, ' ').trim();
+      var el = document.getElementById('req-text');
+      var text = el.hasAttribute('data-lines') ? el.innerText.replace(/\n{3,}/g, '\n\n').trim() : el.textContent.replace(/\s+/g, ' ').trim();
       function done(ok) { note.textContent = ok ? 'Copied.' : 'Copy failed. Select the text and copy it.'; }
       try { navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); }); }
       catch (err) { done(false); }
