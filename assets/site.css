@@ -126,7 +126,9 @@ body{overflow-x:clip}
 .skip:focus{left:16px;z-index:60;background:#FFFFFF;padding:10px 14px;border:2px solid #1B3B6F}
 .sh{position:relative;background:#FFFFFF;border-bottom:1px solid #D3D9E0;z-index:30}
 .sh-row{max-width:1264px;margin:0 auto;padding:12px 32px;display:flex;flex-wrap:nowrap;align-items:center;gap:24px}
-.brand{display:flex;flex-direction:column;gap:2px;margin-right:auto;color:#12161C;text-decoration:none;white-space:nowrap}
+.brand{display:flex;flex-direction:row;align-items:center;gap:10px;margin-right:auto;color:#12161C;text-decoration:none;white-space:nowrap}
+.brand-m{width:38px;height:38px;flex:none}
+.brand-w{display:flex;flex-direction:column;gap:2px}
 .brand-n{font-size:20px;line-height:1.1;font-weight:800;letter-spacing:0.01em}
 .brand-t{font-size:12px;line-height:1.3;font-weight:500;letter-spacing:0.04em;color:#56606C}
 .nav{display:flex;align-items:center;gap:4px 20px;font-size:15px;font-weight:500;white-space:nowrap}
