@@ -32,7 +32,7 @@ summary::-webkit-details-marker{display:none}
 .tr-what small{display:block;margin-top:2px;font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:12px;line-height:1.45;color:#56606C}
 .tr-val{font-family:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;font-size:16px;font-weight:600;text-align:right;white-space:nowrap;color:#157F3B}
 .tr-pass{color:#157F3B}
-.tr-steps li.is-wait{opacity:.4}
+.tr-steps li.is-wait{opacity:.9}
 .tr-steps li.is-wait .tr-val{visibility:hidden}
 .tr-steps li.is-new{background:#F2F4F7}
 .tr-verdict{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:16px;background:#FDECEA;border:1.5px solid #B42318}
